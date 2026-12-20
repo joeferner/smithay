@@ -91,6 +91,7 @@ pub mod viewporter;
 pub mod virtual_keyboard;
 pub mod virtual_pointer;
 pub mod wlr_foreign_toplevel;
+pub mod wlr_output_management;
 pub mod workspace_manager;
 pub mod xdg_activation;
 pub mod xdg_foreign;
